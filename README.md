@@ -2,7 +2,7 @@ Personal configuration files for the tools I use daily (MacOS Specific):
 
 ## Layout
 - `aerospace/aerospace.toml` — tiling window manager setup for macOS.
-- `vscode/settings.json` & `vscode/keybindings.json` — minimal VS Code setup with vim-style navigation and sp,e R-friendly bindings.
+- `vscode/settings.json` & `vscode/keybindings.json` — minimal VS Code setup with vim-style navigation and some R-friendly bindings.
 - `zsh/.zshrc` — Zsh + Oh My Zsh with Powerlevel10k, vi mode, zoxide, and useful aliases.
 - `obsidian/` — placeholder folders for plugins and themes to keep a consistent vault layout.
 
