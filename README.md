@@ -12,5 +12,6 @@ Personal configuration files for the tools I use daily (MacOS Specific):
 - **[Zsh](https://ohmyz.sh/)**: Requires Oh My Zsh, Powerlevel10k, `zsh-syntax-highlighting`, `zsh-autosuggestions`, and `zoxide`. vi-mode is on by default
 - **[Obsidian](https://obsidian.md/)**: Keep plugins in `obsidian/plugins` and themes in `obsidian/themes` to mirror your vault setup if you want to version them later.
 - **[Ghostty](https://ghostty.org/)**: My current terminal emulator of choice; settings live in the app, but fonts/themes in Zsh and VSCode complement it.
+- **[Rex](https://superlogical.com/rex)**: A newer terminal from the team behind Ghostty, built on the same core (libghostty). Adds persistent sessions that survive disconnects and can be picked up from other devices, plus built-in remote access over SSH and Tailscale. Note that it is still early in its development cycle.
 
 Keep gitleaks handy (`pre-commit install`) to avoid committing secrets.
