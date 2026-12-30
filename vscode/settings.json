@@ -1,42 +1,172 @@
 {
+  // -----------------------------
   // Editor Settings
-  "editor.fontSize": 14,
-  "editor.fontFamily": "'Fira Code'",
-  "editor.tabSize": 2,
-  "editor.formatOnSave": true,
+  // -----------------------------
+  "editor.cursorBlinking": "solid",
+  "editor.cursorSmoothCaretAnimation": "on",
   "editor.defaultFormatter": "REditorSupport.r",
+  "editor.fontFamily": "'Fira Code'",
+  "editor.fontSize": 14,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.guides.indentation": true,
+  "editor.lineNumbers": "on",
   "editor.minimap.enabled": false,
+  "editor.renderLineHighlight": "none",
   "editor.renderWhitespace": "none",
   "editor.smoothScrolling": true,
-  "editor.cursorBlinking": "smooth",
-  "editor.cursorSmoothCaretAnimation": "on",
-  "editor.guides.indentation": true,
-  "editor.renderLineHighlight": "none",
+  "editor.tabSize": 2,
   "editor.wordWrap": "on",
-  "editor.lineNumbers": "relative",
-  "workbench.editor.enablePreviewFromQuickOpen": false,
-  "workbench.startupEditor": "none",
-  "workbench.iconTheme": "material-icon-theme",
-  "workbench.colorTheme": "GitHub Light",
-  "workbench.sideBar.location": "right",
-  "workbench.activityBar.location": "top",
-  "workbench.list.smoothScrolling": true,
-  "workbench.preferredLightColorTheme": "GitHub Light Default",
-  "workbench.preferredDarkColorTheme": "GitHub Dark Default",
-  // Terminal Settings
-  "terminal.integrated.defaultProfile.osx": "zsh",
-  "terminal.integrated.fontSize": 14,
-  "terminal.integrated.enableMultiLinePasteWarning": "never",
-  "terminal.integrated.smoothScrolling": true,
+  // -----------------------------
+  // Explorer Settings
+  // -----------------------------
+  "explorer.autoReveal": true,
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  // -----------------------------
+  // Files
+  // -----------------------------
+  "files.associations": {
+    "*.Rmd": "rmd"
+  },
+  "files.autoSave": "afterDelay",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  // -----------------------------
+  // Git Settings
+  // -----------------------------
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": false,
+  // -----------------------------
+  // Language Formatters
+  // -----------------------------
+  "[css]": {
+    "editor.defaultFormatter": "vscode.css-language-features"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[quarto]": {
+    "editor.defaultFormatter": "quarto.quarto"
+  },
+  "[r]": {
+    "editor.formatOnSave": true
+  },
+  // -----------------------------
+  // Latex Workshop
+  // -----------------------------
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk",
+      "tools": [
+        "latexmk"
+      ]
+    },
+    {
+      "name": "pdflatex*2",
+      "tools": [
+        "pdflatex",
+        "pdflatex"
+      ]
+    }
+  ],
+  // -----------------------------
+  // Path Autocomplete
+  // -----------------------------
+  "path-autocomplete.pathMappings": {
+    "/": "/",
+    "./": "${folder}"
+  },
+  // -----------------------------
+  // Path Intellisense
+  // -----------------------------
+  "path-intellisense.absolutePathToWorkspace": true,
+  "path-intellisense.autoSlashAfterDirectory": true,
+  // -----------------------------
+  "python.defaultInterpreterPath": "",
+  "python.venvPath": "",
+  // R Settings
+  // -----------------------------
+  "r.alwaysUseActiveTerminal": true,
+  "r.bracketedPaste": true,
+  "r.linting.enabled": false,
+  "r.lsp.debug": true,
+  "r.lsp.diagnostics": false,
+  "r.plot.useHttpgd": true,
+  "r.rterm.mac": "",
+  // -----------------------------
+  // Search, Suggestions
+  // -----------------------------
+  "javascript.suggest.paths": false,
+  "typescript.suggest.paths": false,
+  // -----------------------------
+  // Security
+  // -----------------------------
+  "security.workspace.trust.untrustedFiles": "open",
+  // -----------------------------
+  // Spellchecker Words
+  // -----------------------------
+  "cSpell.userWords": [
+    "CRAN",
+    "fahr",
+    "ggplot",
+    "Ghostty",
+    "Hadley",
+    "Hyperparameters",
+    "Kaggle",
+    "Manuelpillai",
+    "Matplotlib",
+    "myenv",
+    "numpy",
+    "overfitting",
+    "Primeagen",
+    "pyenv",
+    "Rmarkdown",
+    "Rstudio",
+    "Scikit",
+    "seaborn",
+    "Starmer",
+    "Theo",
+    "Tidymodels",
+    "Tidyverse",
+    "venv",
+    "Wickham's"
+  ],
+  // -----------------------------
+  // Terminal
+  // -----------------------------
   "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
   "terminal.integrated.fontFamily": "MesloLGS NF",
-  // VIM Settings
-  "vim.useSystemClipboard": true,
-  "vim.foldfix": true,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.smoothScrolling": true,
+  // -----------------------------
+  // Tinymist (Typst)
+  // -----------------------------
+  "tinymist.preview.scrollSync": "onSelectionChange",
+  "tinymist.exportPdf": "onType",
+  "tinymist.outputPath": "$root/target/$dir/$name",
+  "tinymist.previewFeature": "enable",
+  // -----------------------------
+  // Vim Settings
+  // -----------------------------
   "vim.easymotion": true,
-  "vim.incsearch": true,
-  "vim.useCtrlKeys": true,
+  "vim.foldfix": true,
+  "vim.handleKeys": {
+    "<C-a>": false,
+    "<C-f>": false
+  },
   "vim.hlsearch": true,
+  "vim.incsearch": true,
   "vim.insertModeKeyBindings": [
     {
       "before": [
@@ -48,6 +178,7 @@
       ]
     }
   ],
+  "vim.leader": "<space>",
   "vim.normalModeKeyBindingsNonRecursive": [
     {
       "before": [
@@ -77,20 +208,12 @@
       "silent": true
     }
   ],
-  "vim.leader": "<space>",
-  "vim.handleKeys": {
-    "<C-a>": false,
-    "<C-f>": false
-  },
-  // To improve performance
-  "extensions.experimental.affinity": {
-    "vscodevim.vim": 1
-  },
-  // Git Settings
-  "git.enableSmartCommit": false,
-  "git.autofetch": true,
-  "git.confirmSync": false,
-  // UI Customization
+  "vim.useCtrlKeys": true,
+  "vim.useSystemClipboard": true,
+  // -----------------------------
+  // VS Code UI / Workbench
+  // -----------------------------
+  "workbench.activityBar.location": "top",
   "workbench.colorCustomizations": {
     "editorCursor.foreground": "#3cf27f",
     "[Aura Dracula Spirit (Soft)]": {
@@ -98,51 +221,77 @@
       "sideBar.background": "#5209e4"
     }
   },
-  // Editor Enhancements
-  "editor.formatOnPaste": true,
-  // File Settings
-  "files.associations": {
-    "*.Rmd": "rmd"
-  },
-  "files.insertFinalNewline": true,
-  "files.trimTrailingWhitespace": true,
-  "files.autoSave": "afterDelay",
-  // Suggestions
-  "typescript.suggest.paths": false,
-  "javascript.suggest.paths": false,
-  // Explorer Settings
-  "explorer.confirmDragAndDrop": false,
-  "explorer.autoReveal": true,
-  "explorer.compactFolders": false,
-  // Breadcrumbs
-  "breadcrumbs.enabled": true,
-  // Window Settings
-  "window.openFoldersInNewWindow": "off",
-  "window.commandCenter": false,
+  "workbench.colorTheme": "GitHub Light",
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.list.smoothScrolling": true,
+  "workbench.layoutControl.enabled": false,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.sideBar.location": "right",
+  "workbench.startupEditor": "none",
+  // -----------------------------
+  // Window
+  // -----------------------------
   "window.autoDetectColorScheme": true,
+  "window.commandCenter": false,
   "window.customTitleBarVisibility": "windowed",
-  // Settings Sync
+  "window.openFoldersInNewWindow": "off",
+  "window.systemColorTheme": "auto",
+  "@azure.argTenant": "",
+  "chat.commandCenter.enabled": false,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true
+  },
+  "diffEditor.ignoreTrimWhitespace": false,
   "settingsSync.ignoredSettings": [
     "r.rpath.windows",
     "r.rterm.windows"
   ],
-  // R-Specific Settings (radian)
-  "@azure.argTenant": "",
-  "r.rterm.mac": "",
-  "r.alwaysUseActiveTerminal": true,
-  "r.bracketedPaste": true,
-  "r.plot.useHttpgd": true,
-  "r.lsp.debug": true,
-  "r.linting.enabled": false,
-  "r.lsp.diagnostics": false,
-  "[r]": {
-    "editor.formatOnSave": true
-  },
-  // GitHub Copilot
-  "python.defaultInterpreterPath": "",
-  "python.venvPath": "",
   "github.copilot.enable": {
-    "quarto": true,
-    "*": true
-  }
+    "*": true,
+    "plaintext": false,
+    "markdown": true,
+    "scminput": false,
+    "quarto": true
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "SAS.connectionProfiles": {
+    "activeProfile": "",
+    "profiles": {}
+  },
+  "diffEditor.codeLens": true,
+  "vsicons.dontShowNewVersionMessage": true,
+  "workbench.editor.enablePreview": false,
+  "r.debugger.trackTerminals": true,
+  "workbench.editor.defaultBinaryEditor": "default",
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.docx": "cweijan.officeViewer",
+    "*.xlsx": "default",
+    "*.csv": "ai-mlstudio.dataEditor"
+  },
+  "workbench.editor.useModal": "some",
+  "chat.tools.urls.autoApprove": {
+    "https://code.visualstudio.com": true,
+    "https://github.com/microsoft/vscode/wiki/*": true,
+    "https://api.census.gov/data/2024/acs/acs5/variables.json": {
+      "approveRequest": true,
+      "approveResponse": false
+    }
+  },
+  "claudeCode.preferredLocation": "sidebar",
+  "workbench.diffEditorAssociations": {
+    "*.csv": "default"
+  },
+  "chat.mcp.gallery.enabled": true,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "workbench.browser.showInTitleBar": false,
+  "window.confirmBeforeClose": "keyboardOnly",
+  "makefile.configureOnOpen": true,
+  "claudeCode.hideOnboarding": true,
+  "workbench.preferredLightColorTheme": "GitHub Light Default",
+  "window.density.layout": "compact",
+  "workbench.productIconTheme": "macos-modern",
+  "claudeCode.newLook": true,
+  "workbench.statusBar.visible": false
 }

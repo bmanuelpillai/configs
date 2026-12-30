@@ -1,7 +1,7 @@
 [
+    // ======================== R-Specific Shortcuts ========================
+    // Pipe operator shortcut for R using native pipe `|>`
     {
-        // R-specific shortcuts
-        // Insert the pipe operator |> in R files
         "key": "cmd+shift+m",
         "command": "type",
         "args": {
@@ -9,8 +9,8 @@
         },
         "when": "editorTextFocus"
     },
+    // Insert comment block for R, useful for section headings
     {
-        // Insert R code in quarto doc
         "key": "cmd+shift+r",
         "command": "editor.action.insertSnippet",
         "when": "editorLangId == r && editorTextFocus",
@@ -18,18 +18,23 @@
             "snippet": "# ${TM_SELECTED_TEXT}$0 ----"
         }
     },
+    // ======================== Terminal Management ========================
     // Open a new terminal window
     {
         "key": "cmd+shift+,",
         "command": "workbench.action.terminal.new"
     },
-    // Hide Terminal
+    // Toggle terminal visibility
     {
         "key": "cmd+shift+d",
         "command": "workbench.action.terminal.toggleTerminal"
     },
-    // Vim-Specific Shortcuts
-    // Editor Navigation
+    {
+        "key": "ctrl+shift+d",
+        "command": "workbench.action.toggleMaximizedPanel"
+    },
+    // ======================== Vim-Specific Shortcuts ========================
+    // ======================== Editor Navigation ========================
     // Move between editors using directional keys (left, right, up, down)
     {
         "key": "ctrl+shift+h",
@@ -57,14 +62,13 @@
         "command": "workbench.action.toggleSidebarVisibility"
     },
     {
-        "key": "ctrl+=",
-        "command": "workbench.action.zoomIn"
+        "key": "shift+cmd+e",
+        "command": "workbench.view.explorer"
     },
     {
-        "key": "ctrl+-",
-        "command": "workbench.action.zoomOut"
+        "key": "shift+cmd+r",
+        "command": "claude-vscode.sidebar.open"
     },
-    // Collapse folders
     {
         "key": "shift+cmd+=",
         "command": "workbench.files.action.collapseExplorerFolders"
@@ -72,23 +76,23 @@
     // ======================== Editor Management ========================
     // Navigate between open files using specific keys
     {
-        "key": "cmd+]",
+        "key": "cmd+'",
         "command": "workbench.action.quickOpenPreviousRecentlyUsedEditorInGroup",
         "when": "!activeEditorGroupEmpty"
     },
     {
-            "key": "cmd+[",
+        "key": "cmd+[",
         "command": "workbench.action.quickOpenLeastRecentlyUsedEditorInGroup",
         "when": "!activeEditorGroupEmpty"
     },
     // Open and switch through editors using Ctrl + Shift shortcuts
     {
-        "key": "ctrl+shift+[",
+        "key": "alt+shift+[",
         "command": "workbench.action.quickOpenNavigatePreviousInEditorPicker",
         "when": "inEditorsPicker && inQuickOpen"
     },
     {
-        "key": "ctrl+shift+]",
+        "key": "alt+shift+]",
         "command": "workbench.action.quickOpenNavigateNextInEditorPicker",
         "when": "inEditorsPicker && inQuickOpen"
     },
@@ -154,8 +158,16 @@
         "command": "-workbench.action.splitEditorRight"
     },
     {
-        "key": "cmd+o",
-        "command": "workbench.action.quickOpen"
+        "key": "cmd+k cmd+;",
+        "command": "workbench.action.splitEditorLeft"
+    },
+    {
+        "key": "cmd+k cmd+\\",
+        "command": "-workbench.action.splitEditorLeft"
+    },
+    {
+        "key": "cmd+p",
+        "command": "-workbench.action.quickOpen"
     },
     {
         "key": "ctrl+shift+n",
@@ -166,8 +178,85 @@
         "command": "-workbench.action.newWindow"
     },
     {
+        "key": "f",
+        "command": "-notebook.find",
+        "when": "notebookEditorFocused && !inputFocus && !notebookOutputInputFocused"
+    },
+    {
+        "key": "ctrl+cmd+f",
+        "command": "-workbench.action.toggleFullScreen",
+        "when": "!isIOS"
+    },
+    {
+        "key": "ctrl+f",
+        "command": "-cursorRight",
+        "when": "textInputFocus"
+    },
+    {
+        "key": "ctrl+f",
+        "command": "-extension.vim_ctrl+f",
+        "when": "editorTextFocus && vim.active && vim.use<C-f> && !inDebugRepl && vim.mode != 'Insert'"
+    },
+    {
         "key": "ctrl+f",
         "command": "workbench.action.toggleFullScreen",
         "when": "!isIOS"
+    },
+    {
+        "key": "shift+alt+[",
+        "command": "-github.copilot.previousComparisonPanelSolution",
+        "when": "github.copilot.comparisonPanelEnabled && github.copilot.comparisonPanelVisible && activeWebviewPanelId == 'GitHub Copilot Comparison'"
+    },
+    {
+        "key": "shift+alt+]",
+        "command": "-github.copilot.nextComparisonPanelSolution",
+        "when": "github.copilot.comparisonPanelEnabled && github.copilot.comparisonPanelVisible && activeWebviewPanelId == 'GitHub Copilot Comparison'"
+    },
+    {
+        "key": "shift+ctrl+[",
+        "command": "workbench.action.decreaseViewSize",
+        "when": "!isAuxiliaryWindowFocusedContext"
+    },
+    {
+        "key": "shift+ctrl+]",
+        "command": "workbench.action.increaseViewSize",
+        "when": "!isAuxiliaryWindowFocusedContext"
+    },
+    {
+        "key": "alt+cmd+c",
+        "command": "-copyFilePath",
+        "when": "!editorFocus"
+    },
+    {
+        "key": "alt+cmd+c",
+        "command": "copyRelativeFilePath",
+        "when": "!editorFocus"
+    },
+    {
+        "key": "shift+alt+cmd+c",
+        "command": "-copyRelativeFilePath",
+        "when": "!editorFocus"
+    },
+    {
+        "key": "alt+h",
+        "command": "-git.viewFileHistory"
+    },
+    // Force Cmd+O to always use Quick Open (file switcher)
+    {
+        "key": "cmd+o",
+        "command": "workbench.action.quickOpen"
+    },
+    // Fully remove default macOS file dialog bindings
+    {
+        "key": "cmd+o",
+        "command": "-workbench.action.files.openFile"
+    },
+    {
+        "key": "cmd+o",
+        "command": "-workbench.action.files.openFileFolder"
+    },
+    {
+        "key": "cmd+o",
+        "command": "-workbench.action.files.openFolderViaWorkspace"
     }
 ]
