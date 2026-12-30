@@ -1,0 +1,17 @@
+{
+  "theme": "system",
+  "interfaceFontFamily": "Times New Roman",
+  "cssTheme": "",
+  "accentColor": "#0aa7f5",
+  "baseFontSize": 16,
+  "textFontFamily": "Times New Roman",
+  "monospaceFontFamily": "Times New Roman",
+  "showRibbon": false,
+  "enabledCssSnippets": [
+    "wide-lines",
+    "vim_cursor"
+  ],
+  "baseFontSizeAction": true,
+  "showViewHeader": true,
+  "translucency": false
+}
