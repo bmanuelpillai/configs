@@ -1,0 +1,5 @@
+[[mgr.prepend_keymap]]
+on = [ "d", "r" ]
+run = '''shell -- sh -c 'open -R "$@"; sleep 0.15; aerospace layout floating; osascript -e "tell application \"Finder\"" -e "if (count of windows) > 0 then" -e "set bounds of front window to {100, 100, 750, 500}" -e "set sidebar width of front window to 0" -e "end if" -e "end tell"' _ %s'''
+desc = "Reveal selected files in small floating Finder window"
+
